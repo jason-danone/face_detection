@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-detection-benchmark"
+version = "0.1.0"
+description = "Notebook-driven comparison of MediaPipe and RetinaFace on a challenging video."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ipywidgets>=8.1.2",
+    "jupyter>=1.0.0",
+    "matplotlib>=3.9.0",
+    "mediapipe>=0.10.14",
+    "numpy>=1.26.4",
+    "opencv-python>=4.10.0.84",
+    "torch>=2.4.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

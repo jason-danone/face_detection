@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/face_detection_benchmark/__init__.py
+src/face_detection_benchmark/mediapipe_backends.py
+src/face_detection_benchmark/pipeline.py
+src/face_detection_benchmark/retinaface_backend.py
+src/face_detection_benchmark/types.py
+src/face_detection_benchmark/utils.py
+src/face_detection_benchmark/video.py
+src/face_detection_benchmark.egg-info/PKG-INFO
+src/face_detection_benchmark.egg-info/SOURCES.txt
+src/face_detection_benchmark.egg-info/dependency_links.txt
+src/face_detection_benchmark.egg-info/requires.txt
+src/face_detection_benchmark.egg-info/top_level.txt
+tests/test_geometry.py
+tests/test_selection.py
