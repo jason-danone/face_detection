@@ -7,3 +7,4 @@ __pycache__/
 outputs/
 fd/
 .mplconfig/
+src/face_detection_benchmark.egg-info/
