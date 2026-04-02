@@ -7,7 +7,7 @@ import numpy as np
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 
-from .utils import DetectionCandidate, clip_bbox
+from face_detection_benchmark.utils import DetectionCandidate, clip_bbox
 
 
 class MediaPipeFaceDetectorBackend:

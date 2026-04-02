@@ -3,8 +3,8 @@ from __future__ import annotations
 import pickle
 from pathlib import Path
 
-from .mediapipe_backends import MediaPipeFaceDetectorBackend, MediaPipeFaceLandmarkerBackend
-from .retinaface_backend import RetinaFaceDetectorBackend
+from backend.mediapipe import MediaPipeFaceDetectorBackend, MediaPipeFaceLandmarkerBackend
+from backend.retinaface import RetinaFaceDetectorBackend
 from .types import BenchmarkRun, DetectionResult
 from .utils import make_detection_result, select_primary_candidate
 from .video import VideoReader

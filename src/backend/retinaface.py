@@ -7,7 +7,7 @@ import numpy as np
 import torch
 from torch import Tensor, nn
 
-from .utils import DetectionCandidate, clip_bbox
+from face_detection_benchmark.utils import DetectionCandidate, clip_bbox
 
 
 def _conv_bn(inp: int, oup: int, stride: int, leaky: float = 0.0) -> nn.Sequential:
